@@ -8,6 +8,7 @@
 board_config_update
 
 case "$(board_name)" in
+	elecom,wrc-x1800gs|\
 	ubnt,edgerouter-x|\
 	ubnt,edgerouter-x-sfp|\
 	iptime,ax2002m|\
